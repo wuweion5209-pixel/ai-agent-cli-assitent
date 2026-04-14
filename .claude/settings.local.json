@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p archive/tests)",
+      "Bash(mv tests/* archive/tests/)",
+      "Bash(rmdir tests:*)",
+      "Bash(mv:*)",
+      "Bash(ls *.md)",
+      "Bash(rm:*)"
+    ]
+  }
+}
